@@ -1,0 +1,233 @@
+/* ===== CONTACT SECTION - STUNNING ===== */
+
+.contact {
+    padding: 120px 0;
+    position: relative;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 40px;
+    align-items: start;
+}
+
+/* ===== CONTACT INFO ===== */
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.info-header {
+    padding: 30px;
+    background: linear-gradient(145deg,
+            rgba(15, 15, 30, 0.9) 0%,
+            rgba(10, 10, 25, 0.95) 100%);
+}
+
+.info-header h3 {
+    font-family: var(--font-display);
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    background: linear-gradient(135deg, #fff, var(--neon-green));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.info-header p {
+    color: var(--text-secondary);
+    line-height: 1.7;
+}
+
+/* Contact Cards */
+.contact-cards {
+    display: grid;
+    gap: 12px;
+}
+
+.contact-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    background: linear-gradient(145deg,
+            rgba(15, 15, 30, 0.85) 0%,
+            rgba(10, 10, 25, 0.9) 100%);
+    transition: all 0.3s ease;
+}
+
+.contact-card:hover {
+    transform: translateX(10px);
+}
+
+.contact-icon {
+    font-size: 1.5rem;
+    filter: drop-shadow(0 0 8px rgba(0, 255, 65, 0.5));
+}
+
+.contact-details {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.contact-label {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.contact-value {
+    font-size: 0.95rem;
+    color: var(--neon-cyan);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a.contact-value:hover {
+    color: var(--neon-green);
+    text-shadow: 0 0 10px rgba(0, 255, 65, 0.5);
+}
+
+/* Terminal */
+.contact-terminal {
+    padding: 20px;
+    background: rgba(5, 5, 15, 0.9);
+    font-family: 'Fira Code', monospace;
+    font-size: 0.9rem;
+}
+
+.contact-terminal .terminal-line {
+    margin-bottom: 8px;
+}
+
+.contact-terminal .prompt {
+    color: var(--neon-green);
+    text-shadow: 0 0 10px var(--neon-green);
+}
+
+.contact-terminal .command {
+    color: var(--neon-cyan);
+}
+
+.contact-terminal .terminal-output {
+    padding-left: 15px;
+    color: var(--neon-yellow);
+    text-shadow: 0 0 8px rgba(240, 255, 0, 0.5);
+}
+
+/* ===== CONTACT FORM ===== */
+.contact-form-wrapper {
+    padding: 40px;
+    background: linear-gradient(145deg,
+            rgba(15, 15, 30, 0.9) 0%,
+            rgba(10, 10, 25, 0.95) 100%);
+}
+
+.contact-form-wrapper h3 {
+    font-family: var(--font-display);
+    font-size: 1.4rem;
+    margin-bottom: 30px;
+    color: #fff;
+}
+
+.contact-form .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.contact-form .form-group {
+    margin-bottom: 20px;
+}
+
+.contact-form label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+
+.label-icon {
+    font-size: 1rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 15px 18px;
+    background: rgba(5, 5, 15, 0.8);
+    border: 1px solid rgba(0, 255, 65, 0.15);
+    border-radius: 12px;
+    color: #fff;
+    font-family: var(--font-body);
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: var(--neon-green);
+    box-shadow:
+        0 0 0 3px rgba(0, 255, 65, 0.1),
+        0 0 20px rgba(0, 255, 65, 0.1);
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: var(--text-muted);
+}
+
+.contact-form textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+/* Submit Button */
+.submit-btn {
+    width: 100%;
+    padding: 18px;
+    font-size: 1.1rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.submit-btn.sending {
+    pointer-events: none;
+}
+
+.submit-btn.success {
+    background: var(--neon-green);
+}
+
+.spinner {
+    width: 20px;
+    height: 20px;
+    border: 2px solid transparent;
+    border-top-color: currentColor;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-form .form-row {
+        grid-template-columns: 1fr;
+    }
+}

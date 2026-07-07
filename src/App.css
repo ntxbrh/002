@@ -1,0 +1,30 @@
+/* ===== APP SPECIFIC STYLES ===== */
+
+.app {
+  position: relative;
+  min-height: 100vh;
+}
+
+/* Section spacing */
+section {
+  padding: var(--section-padding);
+  position: relative;
+  z-index: 1;
+}
+
+/* Section dividers */
+section::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80%;
+  max-width: 600px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(0, 255, 65, 0.3), transparent);
+}
+
+section:last-of-type::after {
+  display: none;
+}

@@ -1,0 +1,271 @@
+/* ===== PROJECTS SECTION - STUNNING ===== */
+
+.projects {
+    padding: 120px 0;
+    position: relative;
+}
+
+/* ===== FILTER BUTTONS ===== */
+.project-filters {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 50px;
+    flex-wrap: wrap;
+}
+
+/* ===== PROJECTS GRID ===== */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 25px;
+    margin-bottom: 50px;
+}
+
+/* ===== PROJECT CARD - STUNNING ===== */
+.project-card {
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(145deg,
+            rgba(15, 15, 30, 0.85) 0%,
+            rgba(10, 10, 25, 0.9) 100%);
+    animation: fadeInUp 0.5s ease backwards;
+    overflow: hidden;
+}
+
+.project-visual {
+    position: relative;
+    height: 200px;
+    background: linear-gradient(145deg,
+            rgba(0, 255, 65, 0.05) 0%,
+            rgba(0, 212, 255, 0.05) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.project-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.project-card:hover .project-image {
+    transform: scale(1.1);
+}
+
+.project-icon-wrapper {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(145deg,
+            rgba(0, 255, 65, 0.08) 0%,
+            rgba(0, 212, 255, 0.08) 100%);
+}
+
+.project-icon {
+    font-size: 5rem;
+    filter: drop-shadow(0 0 20px rgba(0, 255, 65, 0.5));
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover .project-icon {
+    transform: scale(1.2) rotate(5deg);
+}
+
+/* Overlay */
+.project-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(180deg,
+            transparent 30%,
+            rgba(0, 0, 0, 0.8) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.project-card:hover .project-overlay {
+    opacity: 1;
+}
+
+.overlay-links {
+    display: flex;
+    gap: 15px;
+}
+
+.overlay-link {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 255, 65, 0.15);
+    border: 1px solid var(--neon-green);
+    border-radius: 50%;
+    font-size: 1.5rem;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    transform: translateY(20px);
+}
+
+.project-card:hover .overlay-link {
+    transform: translateY(0);
+}
+
+.overlay-link:hover {
+    background: var(--neon-green);
+    box-shadow: 0 0 30px rgba(0, 255, 65, 0.5);
+}
+
+/* Content */
+.project-content {
+    padding: 25px;
+    flex: 1;
+}
+
+.project-title {
+    font-family: var(--font-display);
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+.project-description {
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+    margin-bottom: 15px;
+    line-height: 1.7;
+}
+
+/* Tags */
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tag {
+    padding: 5px 12px;
+    background: rgba(0, 212, 255, 0.1);
+    border: 1px solid rgba(0, 212, 255, 0.2);
+    border-radius: 20px;
+    font-size: 0.75rem;
+    color: var(--neon-cyan);
+    transition: all 0.3s ease;
+}
+
+.tag:hover {
+    background: rgba(0, 212, 255, 0.2);
+    border-color: var(--neon-cyan);
+}
+
+/* Footer */
+.project-footer {
+    padding: 0 25px 25px;
+}
+
+.project-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--neon-green);
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.project-link:hover {
+    color: #fff;
+    text-shadow: 0 0 10px var(--neon-green);
+}
+
+/* ===== GITHUB CTA - STUNNING ===== */
+.github-cta {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 40px;
+    background: linear-gradient(145deg,
+            rgba(15, 15, 30, 0.9) 0%,
+            rgba(10, 10, 25, 0.95) 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.github-cta::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg,
+            var(--neon-green),
+            var(--neon-cyan),
+            var(--neon-pink));
+}
+
+.github-icon {
+    font-size: 4rem;
+    filter: drop-shadow(0 0 15px rgba(0, 255, 65, 0.5));
+    animation: iconFloat 3s ease-in-out infinite;
+}
+
+@keyframes iconFloat {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.github-content {
+    flex: 1;
+}
+
+.github-content h3 {
+    font-family: var(--font-display);
+    font-size: 1.4rem;
+    margin-bottom: 8px;
+    background: linear-gradient(135deg, #fff, var(--neon-green));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.github-content p {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .projects {
+        padding: 80px 0;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .github-cta {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px;
+    }
+}

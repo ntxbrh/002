@@ -1,0 +1,258 @@
+/* ===== CERTIFICATIONS SECTION - STUNNING ===== */
+
+.certifications {
+    padding: 120px 0;
+    position: relative;
+}
+
+/* ===== CERT GRID ===== */
+.cert-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 25px;
+    margin-bottom: 50px;
+}
+
+/* ===== CERT CARD - STUNNING ===== */
+.cert-card {
+    padding: 30px;
+    background: linear-gradient(145deg,
+            rgba(15, 15, 30, 0.85) 0%,
+            rgba(10, 10, 25, 0.9) 100%);
+    animation: fadeInUp 0.5s ease backwards;
+    position: relative;
+    overflow: hidden;
+}
+
+/* corner decorations */
+.cert-corner {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    border: 2px solid rgba(0, 255, 65, 0.3);
+    transition: all 0.3s ease;
+}
+
+.cert-corner-tl {
+    top: 10px;
+    left: 10px;
+    border-right: none;
+    border-bottom: none;
+}
+
+.cert-corner-br {
+    bottom: 10px;
+    right: 10px;
+    border-left: none;
+    border-top: none;
+}
+
+.cert-card:hover .cert-corner {
+    border-color: var(--neon-green);
+}
+
+.cert-card:hover .cert-corner-tl {
+    width: 40px;
+    height: 40px;
+}
+
+.cert-card:hover .cert-corner-br {
+    width: 40px;
+    height: 40px;
+}
+
+/* Status Colors */
+.cert-card.completed {
+    border-left: 3px solid var(--neon-green);
+}
+
+.cert-card.studying {
+    border-left: 3px solid var(--neon-cyan);
+}
+
+.cert-card.goal {
+    border-left: 3px solid var(--neon-pink);
+}
+
+/* Badge */
+.cert-badge-wrapper {
+    margin-bottom: 20px;
+}
+
+.cert-badge-icon {
+    font-size: 3.5rem;
+    filter: drop-shadow(0 0 15px rgba(0, 255, 65, 0.5));
+}
+
+/* Content */
+.cert-content {
+    margin-bottom: 20px;
+}
+
+.cert-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 14px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.cert-status.completed {
+    background: rgba(0, 255, 65, 0.1);
+    border: 1px solid rgba(0, 255, 65, 0.3);
+    color: var(--neon-green);
+}
+
+.cert-status.studying {
+    background: rgba(0, 212, 255, 0.1);
+    border: 1px solid rgba(0, 212, 255, 0.3);
+    color: var(--neon-cyan);
+}
+
+.cert-status.goal {
+    background: rgba(255, 0, 128, 0.1);
+    border: 1px solid rgba(255, 0, 128, 0.3);
+    color: var(--neon-pink);
+}
+
+.cert-name {
+    font-family: var(--font-display);
+    font-size: 1.3rem;
+    margin-bottom: 8px;
+    color: #fff;
+}
+
+.cert-issuer {
+    font-size: 0.9rem;
+    color: var(--neon-cyan);
+    margin-bottom: 12px;
+}
+
+.cert-description {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+/* Footer */
+.cert-footer {
+    display: flex;
+    align-items: center;
+}
+
+.cert-date {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.date-icon {
+    font-size: 1rem;
+}
+
+/* ===== LEARNING CTA - STUNNING ===== */
+.learning-cta {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 40px;
+    background: linear-gradient(145deg,
+            rgba(15, 15, 30, 0.9) 0%,
+            rgba(10, 10, 25, 0.95) 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.learning-cta::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg,
+            var(--neon-cyan),
+            var(--neon-pink),
+            var(--neon-purple));
+}
+
+.learning-icon {
+    font-size: 4rem;
+    filter: drop-shadow(0 0 15px rgba(0, 212, 255, 0.5));
+    animation: iconFloat 3s ease-in-out infinite;
+}
+
+.learning-content {
+    flex: 1;
+}
+
+.learning-content h3 {
+    font-family: var(--font-display);
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+    background: linear-gradient(135deg, #fff, var(--neon-cyan));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.learning-content p {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    line-height: 1.7;
+}
+
+/* Platform Badges */
+.learning-platforms {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.platform-badge {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 20px;
+    background: rgba(0, 212, 255, 0.08);
+    border: 1px solid rgba(0, 212, 255, 0.2);
+    border-radius: 12px;
+    font-size: 0.9rem;
+    color: var(--neon-cyan);
+    transition: all 0.3s ease;
+}
+
+.platform-badge:hover {
+    background: rgba(0, 212, 255, 0.15);
+    border-color: var(--neon-cyan);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0, 212, 255, 0.2);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .certifications {
+        padding: 80px 0;
+    }
+
+    .cert-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .learning-cta {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px;
+    }
+
+    .learning-platforms {
+        justify-content: center;
+    }
+}
